@@ -92,6 +92,12 @@ section[id]{scroll-margin-top:5.5rem}
 .page-hero{padding:clamp(2.8rem,7vw,4.5rem) 0 clamp(2rem,5vw,3rem);background:radial-gradient(60% 90% at 10% 10%,rgba(31,111,224,.16),transparent 60%),radial-gradient(50% 80% at 95% 20%,rgba(122,63,214,.16),transparent 60%),var(--black);border-bottom:1px solid var(--line)}
 .page-hero .hero-grid{grid-template-columns:auto 1fr;gap:2rem}
 .page-hero img.app-icon{width:120px;height:120px;border-radius:26px}
+/* Google Play badge */
+.store-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:1rem}
+.play-badge{height:58px;width:auto;display:block}
+.play-badge-link{display:inline-block;line-height:0}
+.play-badge-link:focus{outline:2px solid var(--silver-2);outline-offset:4px}
+.play-legal{margin-top:.75rem;font-size:.8rem;max-width:42rem}
 /* footer */
 .site-footer{background:var(--black);border-top:1px solid var(--line);padding:2.5rem 0;color:var(--silver-2);font-size:.95rem}
 .footer-grid{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:center}
